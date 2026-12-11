@@ -69,7 +69,7 @@ while ($true) {
     $stream.close()
     $client.Close()
 
-    # Recieved a "ping" so we can discard and wait again
+    # Received a "ping" so we can discard and wait again
     if ($text.Trim() -ne 'ping') {
         if ($Output) {
             $text | Set-Content $Output
